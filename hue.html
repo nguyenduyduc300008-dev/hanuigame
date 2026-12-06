@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bảo Nguyên Xanh — Homestay &amp; Nghỉ Dưỡng Sinh Thái | Đặt Phòng Trực Tiếp</title>
+  <meta name="description" content="Đặt phòng trực tiếp tại Bảo Nguyên Xanh Homestay — Không gian nghỉ dưỡng sinh thái xanh mát, giá minh bạch, xác nhận tức thì." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= PRELOADER 1% - 100% ================= -->
+  <div id="preloader" class="preloader" role="status" aria-live="polite" aria-label="Đang tải trang Bảo Nguyên Xanh">
+    <div class="preloader-bg-orb preloader-bg-orb--1" aria-hidden="true"></div>
+    <div class="preloader-bg-orb preloader-bg-orb--2" aria-hidden="true"></div>
+
+    <div class="preloader-card">
+      <div class="preloader-emblem" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none" class="emblem-svg">
+          <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4" />
+          <path d="M32 48C32 48 16 38 16 24C16 17.5 21.5 13 32 13C42.5 13 48 17.5 48 24C48 38 32 48 32 48Z" fill="var(--tea-green)" stroke="currentColor" stroke-width="1.75" />
+          <path d="M32 18V46M32 28L40 22M32 34L24 28" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <p class="preloader-kicker">HOMESTAY &amp; ECO RETREAT</p>
+      <h1 class="preloader-brand">Bảo Nguyên Xanh</h1>
+      <p id="preloader-status" class="preloader-status">Đang chuẩn bị khu vườn xanh cho bạn...</p>
+
+      <div class="preloader-meter">
+        <div class="preloader-percent-row">
+          <span class="preloader-label">Tiến trình</span>
+          <span id="preloader-percent" class="preloader-percent">1%</span>
+        </div>
+        <div class="preloader-track" aria-hidden="true">
+          <div id="preloader-fill" class="preloader-fill" style="width: 1%;"></div>
+        </div>
+      </div>
+
+      <button id="preloader-skip" type="button" class="preloader-skip">
+        Vào trang ngay
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ================= HEADER / NAVIGATION ================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="Trang chủ Bảo Nguyên Xanh">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Bảo Nguyên Xanh</strong>
+          <small>Homestay Sinh Thái</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#rooms">Hạng phòng</a>
+        <a href="#amenities">Tiện nghi</a>
+        <a href="#policies">Giá &amp; Chính sách</a>
+        <a href="#location">Vị trí</a>
+        <a href="#reviews">Đánh giá</a>
+        <a href="#faq">Hỏi đáp</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:0909888777" class="header-phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span>0909 888 777</span>
+        </a>
+        <a href="#booking" class="btn btn-primary btn-sm">Đặt phòng ngay</a>
+        <button id="mobile-menu-btn" type="button" class="mobile-menu-btn" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <a href="#rooms">Hạng phòng</a>
+      <a href="#amenities">Tiện nghi</a>
+      <a href="#policies">Giá &amp; Chính sách</a>
+      <a href="#location">Vị trí</a>
+      <a href="#reviews">Đánh giá</a>
+      <a href="#faq">Hỏi đáp</a>
+      <a href="#booking" class="btn btn-primary">Đặt phòng ngay</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= 1. HERO SECTION & QUICK BOOKING BAR ================= -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="pill-badge">
+            <span class="dot-live" aria-hidden="true"></span>
+            Đang mở lịch đặt phòng mùa đẹp nhất · Ưu đãi đặt trực tiếp -10%
+          </div>
+          <h2 class="hero-title">
+            Chạm vào sự bình yên giữa khu vườn xanh tại <span class="highlight-text">Bảo Nguyên Xanh</span>
+          </h2>
+          <p class="hero-subtitle">
+            Homestay gỗ ấm áp nép mình bên đồi trà và thung lũng mây. Cách trung tâm chỉ 7 phút di chuyển, đầy đủ bếp riêng, sân BBQ và không gian tách biệt ồn ào phố thị.
+          </p>
+
+          <div class="hero-stats">
+            <div class="stat-chip">
+              <strong>4.95 / 5</strong>
+              <span>148 đánh giá thực tế</span>
+            </div>
+            <div class="stat-chip">
+              <strong>3 hạng căn</strong>
+              <span>Riêng tư · Sân vườn xanh</span>
+            </div>
+            <div class="stat-chip">
+              <strong>5 phút</strong>
+              <span>Xác nhận đặt phòng</span>
+            </div>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#rooms" class="btn btn-primary btn-lg">
+              Xem phòng &amp; Bảng giá
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#location" class="btn btn-soft btn-lg">Xem vị trí trên bản đồ</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-photo-frame">
+            <img
+              src="https://images.unsplash.com/photo-1587061949409-02df41d5e562?auto=format&fit=crop&w=1200&q=85"
+              alt="Nhà gỗ Bảo Nguyên Xanh giữa khu vườn cây xanh mát"
+              class="hero-img"
+            />
+            <div class="hero-floating-card">
+              <div class="floating-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <div>
+                <strong>Cam kết ảnh thật 100%</strong>
+                <span>Hoàn cọc linh hoạt trước 5 ngày</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sticky/Floating Quick Booking Bar -->
+      <div class="container booking-bar-wrap reveal">
+        <form id="quick-search-form" class="booking-bar" aria-label="Thanh tìm phòng nhanh">
+          <div class="booking-field">
+            <label for="qs-checkin">Ngày nhận phòng</label>
+            <input type="date" id="qs-checkin" required />
+          </div>
+          <div class="booking-field">
+            <label for="qs-checkout">Ngày trả phòng</label>
+            <input type="date" id="qs-checkout" required />
+          </div>
+          <div class="booking-field">
+            <label for="qs-guests">Số khách</label>
+            <select id="qs-guests">
+              <option value="2">2 người lớn</option>
+              <option value="3">3 khách</option>
+              <option value="4">4 khách</option>
+              <option value="6">5 – 6 khách</option>
+              <option value="8">Nhóm 7 – 10 khách</option>
+            </select>
+          </div>
+          <div class="booking-field">
+            <label for="qs-room">Hạng phòng ưu tiên</label>
+            <select id="qs-room">
+              <option value="all">Tất cả hạng phòng</option>
+              <option value="pine-loft">Nhà Gỗ Thông Mây (2–3 khách)</option>
+              <option value="tea-bungalow">Bungalow Vườn Trà (2–4 khách)</option>
+              <option value="grand-villa">Villa Đại Ngàn (6–10 khách)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary booking-bar-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" />
+            </svg>
+            Kiểm tra phòng trống
+          </button>
+        </form>
+        <p id="search-feedback" class="search-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ================= 2. ROOMS & BUNGALOWS ================= -->
+    <section id="rooms" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Không gian lưu trú</span>
+            <h2 class="section-title">Chọn căn phù hợp cho kỳ nghỉ của bạn</h2>
+          </div>
+          <div class="filter-pills" role="group" aria-label="Lọc hạng phòng theo số khách">
+            <button type="button" class="filter-pill is-active" data-filter="all">Tất cả (3)</button>
+            <button type="button" class="filter-pill" data-filter="couple">Cặp đôi / 2–3 khách</button>
+            <button type="button" class="filter-pill" data-filter="family">Gia đình / Nhóm</button>
+          </div>
+        </div>
+
+        <div id="rooms-grid" class="rooms-grid">
+          <!-- Room 1 -->
+          <article class="room-card reveal" data-room-id="pine-loft" data-capacity="3" data-category="couple">
+            <div class="room-media">
+              <img
+                src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=900&q=80"
+                alt="Nhà Gỗ Thông Mây với cửa kính nhìn ra vườn cây"
+                loading="lazy"
+              />
+              <span class="room-status status-available">Còn 2 căn trống</span>
+              <button type="button" class="gallery-trigger" data-gallery="pine-loft" aria-label="Xem thêm ảnh Nhà Gỗ Thông Mây">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect width="18" height="18" x="3" y="3" rx="2" /><circle cx="9" cy="9" r="2" /><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+                </svg>
+                4 ảnh
+              </button>
+            </div>
+            <div class="room-body">
+              <div class="room-meta-row">
+                <span>35 m²</span>
+                <span>·</span>
+                <span>2 – 3 khách</span>
+                <span>·</span>
+                <span>1 giường King</span>
+              </div>
+              <h3 class="room-name">Nhà Gỗ Thông Mây</h3>
+              <p class="room-desc">
+                Thiết kế gỗ thông tự nhiên, cửa kính lớn đón nắng sớm và hiên gỗ uống trà ngắm thung lũng. Phù hợp cho cặp đôi hoặc bạn thân.
+              </p>
+              <ul class="room-highlights">
+                <li>Ban công riêng nhìn ra đồi thông</li>
+                <li>Máy chiếu mini &amp; bồn tắm gỗ</li>
+                <li>Góc bếp pha trà, cà phê miễn phí</li>
+              </ul>
+              <div class="room-footer">
+                <div class="room-price">
+                  <strong>950.000đ</strong><span>/đêm (T2–T5)</span>
+                  <small>Cuối tuần T6–CN: 1.150.000đ/đêm</small>
+                </div>
+                <button type="button" class="btn btn-primary select-room-btn" data-select-room="pine-loft">
+                  Chọn phòng này
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Room 2 -->
+          <article class="room-card reveal" data-room-id="tea-bungalow" data-capacity="4" data-category="couple family">
+            <div class="room-media">
+              <img
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+                alt="Bungalow Vườn Trà có sân hiên rộng"
+                loading="lazy"
+              />
+              <span class="room-status status-limited">Chỉ còn 1 căn</span>
+              <button type="button" class="gallery-trigger" data-gallery="tea-bungalow" aria-label="Xem thêm ảnh Bungalow Vườn Trà">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect width="18" height="18" x="3" y="3" rx="2" /><circle cx="9" cy="9" r="2" /><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+                </svg>
+                4 ảnh
+              </button>
+            </div>
+            <div class="room-body">
+              <div class="room-meta-row">
+                <span>52 m²</span>
+                <span>·</span>
+                <span>2 – 4 khách</span>
+                <span>·</span>
+                <span>2 giường Queen</span>
+              </div>
+              <h3 class="room-name">Bungalow Vườn Trà Xanh</h3>
+              <p class="room-desc">
+                Bao quanh bởi hàng cây xanh và vườn thảo mộc. Có bếp nấu ăn riêng đầy đủ dụng cụ và khoảng sân cỏ riêng cho tiệc trà chiều.
+              </p>
+              <ul class="room-highlights">
+                <li>Sân hiên riêng 15 m² tổ chức BBQ</li>
+                <li>Bếp từ, tủ lạnh &amp; đầy đủ bát đĩa</li>
+                <li>Cho phép mang theo thú cưng nhỏ</li>
+              </ul>
+              <div class="room-footer">
+                <div class="room-price">
+                  <strong>1.450.000đ</strong><span>/đêm (T2–T5)</span>
+                  <small>Cuối tuần T6–CN: 1.750.000đ/đêm</small>
+                </div>
+                <button type="button" class="btn btn-primary select-room-btn" data-select-room="tea-bungalow">
+                  Chọn phòng này
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Room 3 -->
+          <article class="room-card reveal" data-room-id="grand-villa" data-capacity="10" data-category="family">
+            <div class="room-media">
+              <img
+                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
+                alt="Villa Nguyên Căn Đại Ngàn Bảo Nguyên Xanh"
+                loading="lazy"
+              />
+              <span class="room-status status-available">Còn lịch cuối tuần</span>
+              <button type="button" class="gallery-trigger" data-gallery="grand-villa" aria-label="Xem thêm ảnh Villa Nguyên Căn Đại Ngàn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect width="18" height="18" x="3" y="3" rx="2" /><circle cx="9" cy="9" r="2" /><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+                </svg>
+                4 ảnh
+              </button>
+            </div>
+            <div class="room-body">
+              <div class="room-meta-row">
+                <span>140 m²</span>
+                <span>·</span>
+                <span>6 – 10 khách</span>
+                <span>·</span>
+                <span>3 PN + Phòng khách</span>
+              </div>
+              <h3 class="room-name">Villa Nguyên Căn Đại Ngàn</h3>
+              <p class="room-desc">
+                Nguyên căn biệt lập cho đại gia đình hoặc nhóm bạn. Phòng khách kính tràn viền, sân đốt lửa trại và bãi đậu ô tô 16 chỗ tận cổng.
+              </p>
+              <ul class="room-highlights">
+                <li>3 phòng ngủ khép kín + 4 WC</li>
+                <li>Khu BBQ &amp; lửa trại riêng biệt</li>
+                <li>Tặng set ăn sáng &amp; trà thảo mộc</li>
+              </ul>
+              <div class="room-footer">
+                <div class="room-price">
+                  <strong>3.200.000đ</strong><span>/đêm (T2–T5)</span>
+                  <small>Cuối tuần T6–CN: 3.800.000đ/đêm</small>
+                </div>
+                <button type="button" class="btn btn-primary select-room-btn" data-select-room="grand-villa">
+                  Chọn phòng này
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. AMENITIES & EXPERIENCES ================= -->
+    <section id="amenities" class="section section-tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Tiện nghi &amp; Trải nghiệm</span>
+            <h2 class="section-title">Đầy đủ tiện ích chuẩn nghỉ dưỡng xanh</h2>
+          </div>
+          <p class="section-lead">Mọi chi tiết tại Bảo Nguyên Xanh được chuẩn bị chỉn chu để bạn chỉ cần xách vali đến tận hưởng.</p>
+        </div>
+
+        <div class="amenities-grid">
+          <div class="amenity-group reveal">
+            <div class="amenity-head">
+              <span class="amenity-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M2 4v16" /><path d="M2 8h18a2 2 0 0 1 2 2v10" /><path d="M2 17h20" /><path d="M6 8v9" />
+                </svg>
+              </span>
+              <h3>Tiện nghi trong phòng</h3>
+            </div>
+            <ul class="amenity-list">
+              <li>Wifi cáp quang tốc độ cao (làm việc từ xa mượt)</li>
+              <li>Điều hòa 2 chiều / Máy sưởi mùa lạnh</li>
+              <li>Máy chiếu phim / Smart TV kết nối Netflix</li>
+              <li>Nước nóng năng lượng mặt trời 24/7</li>
+              <li>Máy sấy tóc, khăn cotton &amp; đồ dùng thảo mộc</li>
+            </ul>
+          </div>
+
+          <div class="amenity-group reveal">
+            <div class="amenity-head">
+              <span class="amenity-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M17 22v-2" /><path d="M9 15v-5" /><path d="M12 22v-7" /><path d="M7 22v-7" /><path d="M17 15a5 5 0 0 0-10 0" /><path d="M3 15h18" />
+                </svg>
+              </span>
+              <h3>Không gian chung &amp; Sân vườn</h3>
+            </div>
+            <ul class="amenity-list">
+              <li>Khu vườn xanh 1.200 m² nhiều góc check-in</li>
+              <li>Bếp nướng BBQ ngoài trời có mái che</li>
+              <li>Bãi đỗ ô tô miễn phí trong khuôn viên</li>
+              <li>Khu đọc sách &amp; thưởng trà ngắm hoàng hôn</li>
+              <li>Hệ thống camera an ninh vòng ngoài 24/24</li>
+            </ul>
+          </div>
+
+          <div class="amenity-group reveal">
+            <div class="amenity-head">
+              <span class="amenity-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" />
+                </svg>
+              </span>
+              <h3>Dịch vụ trải nghiệm</h3>
+            </div>
+            <ul class="amenity-list">
+              <li><strong>Miễn phí:</strong> Xe đạp dạo đồi &amp; trà thảo mộc chào đón</li>
+              <li><strong>Đặt trước:</strong> Set nướng BBQ tại vườn (từ 280k/người)</li>
+              <li><strong>Thuê xe máy:</strong> Giao xe tận cổng 120.000đ/ngày</li>
+              <li><strong>Đưa đón bến xe/sân bay:</strong> Theo giá niêm yết</li>
+              <li><strong>Thú cưng:</strong> Đón bé cưng dưới 8kg (Vườn Trà &amp; Villa)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. TRANSPARENT PRICING, POLICIES & BOOKING FORM ================= -->
+    <section id="booking" class="section">
+      <div class="container">
+        <div id="policies" class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Đặt phòng &amp; Minh bạch chi phí</span>
+            <h2 class="section-title">Tính giá tự động &amp; Giữ phòng trong 1 phút</h2>
+          </div>
+          <p class="section-lead">Không phí ẩn. Đặt trực tiếp trên website Bảo Nguyên Xanh được giảm 10% khi nhập mã <code>BAONGUYEN10</code>.</p>
+        </div>
+
+        <div class="booking-workspace">
+          <!-- Left: Booking Form -->
+          <form id="booking-form" class="booking-form-card reveal" novalidate>
+            <div class="form-step-title">
+              <span class="step-num">1</span>
+              <h3>Thông tin lưu trú</h3>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="bk-room">Hạng phòng <span class="req">*</span></label>
+                <select id="bk-room" required>
+                  <option value="pine-loft">Nhà Gỗ Thông Mây (950k – 1.150k/đêm)</option>
+                  <option value="tea-bungalow">Bungalow Vườn Trà Xanh (1.450k – 1.750k/đêm)</option>
+                  <option value="grand-villa">Villa Nguyên Căn Đại Ngàn (3.200k – 3.800k/đêm)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="bk-guests">Tổng số khách <span class="req">*</span></label>
+                <input type="number" id="bk-guests" min="1" max="12" value="2" required />
+                <small id="bk-guest-hint" class="field-hint">Tiêu chuẩn 2 khách. Phụ thu thêm người 150.000đ/khách/đêm.</small>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="bk-checkin">Ngày nhận phòng (14:00) <span class="req">*</span></label>
+                <input type="date" id="bk-checkin" required />
+                <span class="error-msg" id="err-checkin"></span>
+              </div>
+              <div class="form-group">
+                <label for="bk-checkout">Ngày trả phòng (12:00) <span class="req">*</span></label>
+                <input type="date" id="bk-checkout" required />
+                <span class="error-msg" id="err-checkout"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="bk-addons">Dịch vụ cộng thêm (tùy chọn)</label>
+              <div class="addon-chips">
+                <label class="addon-chip">
+                  <input type="checkbox" name="addon" value="bbq" data-price="560000" />
+                  <span>Set BBQ Sân Vườn 2 người (+560.000đ)</span>
+                </label>
+                <label class="addon-chip">
+                  <input type="checkbox" name="addon" value="decor" data-price="300000" />
+                  <span>Trang trí sinh nhật / kỷ niệm (+300.000đ)</span>
+                </label>
+                <label class="addon-chip">
+                  <input type="checkbox" name="addon" value="moto" data-price="120000" />
+                  <span>Thuê xe máy 1 ngày (+120.000đ)</span>
+                </label>
+              </div>
+            </div>
+
+            <hr class="form-divider" />
+
+            <div class="form-step-title">
+              <span class="step-num">2</span>
+              <h3>Thông tin người đặt</h3>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="bk-name">Họ và tên <span class="req">*</span></label>
+                <input type="text" id="bk-name" placeholder="Ví dụ: Nguyễn Minh Anh" required />
+                <span class="error-msg" id="err-name"></span>
+              </div>
+              <div class="form-group">
+                <label for="bk-phone">Số điện thoại / Zalo <span class="req">*</span></label>
+                <input type="tel" id="bk-phone" placeholder="Ví dụ: 0912 345 678" required />
+                <span class="error-msg" id="err-phone"></span>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="bk-email">Email nhận mã xác nhận <span class="req">*</span></label>
+                <input type="email" id="bk-email" placeholder="tenban@email.com" required />
+                <span class="error-msg" id="err-email"></span>
+              </div>
+              <div class="form-group">
+                <label for="bk-promo">Mã ưu đãi</label>
+                <div class="promo-input-wrap">
+                  <input type="text" id="bk-promo" placeholder="Nhập BAONGUYEN10" />
+                  <button type="button" id="apply-promo-btn" class="btn btn-soft btn-sm">Áp dụng</button>
+                </div>
+                <span class="field-hint" id="promo-status"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="bk-note">Ghi chú đặc biệt (đến muộn, mang thú cưng, xuất hóa đơn...)</label>
+              <textarea id="bk-note" rows="2" placeholder="Ví dụ: Dự kiến nhận phòng lúc 16:00, cần chuẩn bị thêm nệm phụ..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="checkbox-consent">
+                <input type="checkbox" id="bk-agree" checked required />
+                <span>Tôi đồng ý với chính sách cọc 30% và hoàn/đổi lịch miễn phí trước 5 ngày của Bảo Nguyên Xanh.</span>
+              </label>
+              <span class="error-msg" id="err-agree"></span>
+            </div>
+
+            <button type="submit" id="submit-booking-btn" class="btn btn-primary btn-lg btn-full">
+              Xác nhận đặt phòng &amp; Lấy mã QR cọc
+            </button>
+          </form>
+
+          <!-- Right: Live Calculator + Policies -->
+          <aside class="booking-sidebar reveal">
+            <div class="summary-card">
+              <div class="summary-top">
+                <span class="summary-badge">Tóm tắt chi phí</span>
+                <h3 id="sum-room-name">Nhà Gỗ Thông Mây</h3>
+                <p id="sum-dates" class="sum-dates">1 đêm · Nhận 14:00 · Trả 12:00</p>
+              </div>
+
+              <dl class="summary-breakdown">
+                <div class="sum-row">
+                  <dt id="sum-nightly-label">Giá phòng (1 đêm)</dt>
+                  <dd id="sum-nightly-val">950.000đ</dd>
+                </div>
+                <div class="sum-row" id="row-extra-guest" hidden>
+                  <dt id="sum-extra-label">Phụ thu thêm khách</dt>
+                  <dd id="sum-extra-val">0đ</dd>
+                </div>
+                <div class="sum-row" id="row-addons" hidden>
+                  <dt>Dịch vụ cộng thêm</dt>
+                  <dd id="sum-addons-val">0đ</dd>
+                </div>
+                <div class="sum-row">
+                  <dt>Phí dọn dẹp (đặt trực tiếp)</dt>
+                  <dd class="text-free">Miễn phí</dd>
+                </div>
+                <div class="sum-row" id="row-discount" hidden>
+                  <dt>Ưu đãi mã giảm giá (-10%)</dt>
+                  <dd id="sum-discount-val" class="text-discount">-0đ</dd>
+                </div>
+              </dl>
+
+              <div class="summary-total">
+                <div>
+                  <span>Tổng cộng dự kiến</span>
+                  <small>Đã bao gồm trà &amp; tiện ích chung</small>
+                </div>
+                <strong id="sum-total">950.000đ</strong>
+              </div>
+
+              <div class="deposit-box">
+                <div>
+                  <span>Cọc giữ phòng ngay (30%)</span>
+                  <strong id="sum-deposit">285.000đ</strong>
+                </div>
+                <div>
+                  <span>Thanh toán khi nhận phòng (70%)</span>
+                  <strong id="sum-remaining">665.000đ</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="policy-card">
+              <h3>Chính sách &amp; Nội quy minh bạch</h3>
+              <ul class="policy-list">
+                <li><strong>Nhận / Trả phòng:</strong> Check-in từ 14:00, Check-out trước 12:00. Hỗ trợ gửi hành lý miễn phí.</li>
+                <li><strong>Hoàn &amp; Đổi ngày:</strong> Hoàn 100% cọc hoặc dời lịch miễn phí nếu báo trước <strong>5 ngày</strong>.</li>
+                <li><strong>Giờ yên tĩnh:</strong> Sau 22:30 hạn chế loa công suất lớn để giữ không gian nghỉ dưỡng chung.</li>
+                <li><strong>Không gian xanh:</strong> Không hút thuốc bên trong phòng gỗ; có khu vực riêng ngoài sân vườn.</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. LOCATION & DIRECTIONS ================= -->
+    <section id="location" class="section section-tinted">
+      <div class="container location-grid">
+        <div class="location-info reveal">
+          <span class="section-eyebrow">Vị trí &amp; Di chuyển</span>
+          <h2 class="section-title">Ẩn mình giữa thiên nhiên, chỉ 7 phút tới trung tâm</h2>
+          <p class="section-lead">
+            <strong>Địa chỉ:</strong> Số 28 Hẻm Thông Xanh, Đường Triệu Việt Vương, Phường 3, TP. Đà Lạt (đường nhựa bằng phẳng, ô tô 16 chỗ vào tận cổng).
+          </p>
+
+          <div class="distance-list">
+            <div class="distance-item">
+              <strong>5 phút (1.8 km)</strong>
+              <span>Hồ Tuyền Lâm &amp; Rừng thông</span>
+            </div>
+            <div class="distance-item">
+              <strong>7 phút (2.6 km)</strong>
+              <span>Quảng trường Lâm Viên &amp; Chợ đêm</span>
+            </div>
+            <div class="distance-item">
+              <strong>3 phút (800 m)</strong>
+              <span>Siêu thị, quán cà phê ngắm bình minh</span>
+            </div>
+            <div class="distance-item">
+              <strong>28 phút</strong>
+              <span>Sân bay Liên Khương (hỗ trợ đặt xe đón)</span>
+            </div>
+          </div>
+
+          <a
+            href="https://maps.google.com/?q=Da+Lat+Lam+Dong"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-soft"
+          >
+            Mở chỉ đường Google Maps
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /><polyline points="15 3 21 3 21 9" /><line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="location-map-card reveal">
+          <div class="map-visual">
+            <div class="map-pin">
+              <span class="pin-pulse" aria-hidden="true"></span>
+              <span class="pin-core">Bảo Nguyên Xanh</span>
+            </div>
+            <div class="map-roads" aria-hidden="true"></div>
+            <div class="map-landmarks">
+              <span class="landmark l1">Đồi Thông · 300m</span>
+              <span class="landmark l2">Hồ Tuyền Lâm · 1.8km</span>
+              <span class="landmark l3">Chợ Đêm · 2.6km</span>
+            </div>
+          </div>
+          <div class="map-note">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" />
+            </svg>
+            <span>Đường vào không dốc gắt, xe gầm thấp và xe 16 chỗ di chuyển dễ dàng. Có bãi đỗ miễn phí 6 ô tô.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. REVIEWS & HOST TRUST ================= -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Cảm nhận khách lưu trú</span>
+            <h2 class="section-title">Được yêu thích bởi sự sạch sẽ và hiếu khách</h2>
+          </div>
+          <div class="host-card-mini">
+            <div class="host-avatar" aria-hidden="true">BN</div>
+            <div>
+              <strong>Chủ nhà: Gia đình Bảo Nguyên</strong>
+              <span>Phản hồi trung bình trong 5 phút · Tiếp đón 24/7</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 trên 5 sao">★★★★★</div>
+            <p class="review-quote">
+              “Phòng Nhà Gỗ Thông Mây thơm mùi gỗ, sáng mở rèm là thấy sương nhẹ trên vườn cây. Chị chủ chuẩn bị sẵn trà gừng ấm rất tinh tế.”
+            </p>
+            <div class="review-author">
+              <strong>Thu Thảo &amp; Minh Quân</strong>
+              <span>Ở 2 đêm · Nhà Gỗ Thông Mây</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 trên 5 sao">★★★★★</div>
+            <p class="review-quote">
+              “Nhóm mình 8 người đặt Villa Đại Ngàn, sân BBQ rất rộng và sạch. Mọi chi phí báo trên web khớp 100%, không phát sinh thêm.”
+            </p>
+            <div class="review-author">
+              <strong>Anh Hoàng Nam</strong>
+              <span>Ở 3 đêm · Villa Đại Ngàn</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 trên 5 sao">★★★★★</div>
+            <p class="review-quote">
+              “Wifi rất mạnh, mình vừa làm việc từ xa vừa nghỉ dưỡng được. Bungalow Vườn Trà cho mang theo cún cưng nên cả nhà rất ưng.”
+            </p>
+            <div class="review-author">
+              <strong>Khánh Linh</strong>
+              <span>Ở 4 đêm · Bungalow Vườn Trà</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. FAQ ================= -->
+    <section id="faq" class="section section-tinted">
+      <div class="container faq-container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Câu hỏi thường gặp</span>
+            <h2 class="section-title">Giải đáp nhanh trước khi đặt phòng</h2>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>Homestay có chỗ đậu ô tô miễn phí trong khuôn viên không?</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>Có. Khuôn viên Bảo Nguyên Xanh có bãi đậu xe riêng chứa tối đa 6 xe ô tô (từ 4 đến 16 chỗ), hoàn toàn miễn phí và có camera giám sát 24/24.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Tôi có thể nhận phòng sớm hoặc trả phòng muộn hơn giờ quy định không?</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Nếu hôm đó phòng trống trước/sau lịch của bạn, Bảo Nguyên Xanh hỗ trợ nhận phòng sớm từ 11:30 miễn phí. Trường hợp đến sớm hơn nữa, bạn luôn có thể gửi hành lý và nghỉ ngơi tại khu vườn trà.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Nếu thay đổi kế hoạch, chính sách hoàn cọc hoặc đổi ngày như thế nào?</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Bạn được hoàn 100% tiền cọc hoặc dời lịch miễn phí nếu thông báo trước ngày nhận phòng ít nhất 5 ngày. Trong vòng 5 ngày, bạn có thể bảo lưu cọc sang lịch mới trong vòng 3 tháng.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Homestay có hỗ trợ xuất hóa đơn VAT cho công ty không?</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Có. Vui lòng ghi thông tin mã số thuế và tên công ty vào mục Ghi chú khi đặt phòng để bộ phận lễ tân xuất hóa đơn điện tử sau khi trả phòng.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong class="footer-brand">Bảo Nguyên Xanh Homestay</strong>
+        <p>Số 28 Hẻm Thông Xanh, Đường Triệu Việt Vương, Phường 3, TP. Đà Lạt</p>
+        <p>Hotline / Zalo: <a href="tel:0909888777">0909 888 777</a> · Email: <a href="mailto:booking@baonguyenxanh.vn">booking@baonguyenxanh.vn</a></p>
+      </div>
+      <div class="footer-links">
+        <a href="#rooms">Hạng phòng</a>
+        <a href="#amenities">Tiện nghi</a>
+        <a href="#booking">Đặt phòng</a>
+        <a href="#faq">Hỏi đáp</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Bảo Nguyên Xanh Homestay. Thiết kế bảng màu xanh sinh thái tự nhiên.</span>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING SUPPORT CTA ================= -->
+  <div class="floating-support" aria-label="Hỗ trợ nhanh">
+    <a href="tel:0909888777" class="support-btn support-call" aria-label="Gọi hotline 0909 888 777">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+      </svg>
+      <span>Gọi tư vấn</span>
+    </a>
+    <a href="#booking" class="support-btn support-book">Đặt phòng</a>
+  </div>
+
+  <!-- ================= BOOKING CONFIRMATION MODAL ================= -->
+  <div id="confirm-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <button type="button" id="close-confirm-modal" class="modal-close" aria-label="Đóng hộp thoại">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6 6 18" /><path d="m6 6 12 12" />
+        </svg>
+      </button>
+
+      <div class="modal-success-badge" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <polyline points="20 6 9 17 4 12" />
+        </svg>
+      </div>
+      <h2 id="modal-title">Đã giữ phòng tạm thời thành công!</h2>
+      <p class="modal-subtitle">Mã đặt phòng của bạn: <strong id="modal-booking-code">BNX-2026-0001</strong></p>
+
+      <div class="modal-details" id="modal-summary-text"></div>
+
+      <div class="qr-payment-box">
+        <div class="qr-mock" aria-label="Mã QR chuyển khoản cọc">
+          <svg viewBox="0 0 120 120" width="112" height="112" fill="none">
+            <rect width="120" height="120" rx="10" fill="#FFFFFF" />
+            <rect x="10" y="10" width="28" height="28" rx="4" stroke="#162A13" stroke-width="5" />
+            <rect x="19" y="19" width="10" height="10" fill="#162A13" />
+            <rect x="82" y="10" width="28" height="28" rx="4" stroke="#162A13" stroke-width="5" />
+            <rect x="91" y="19" width="10" height="10" fill="#162A13" />
+            <rect x="10" y="82" width="28" height="28" rx="4" stroke="#162A13" stroke-width="5" />
+            <rect x="19" y="91" width="10" height="10" fill="#162A13" />
+            <path d="M48 12h8v8h-8zm16 0h8v16h-8zm-16 16h8v8h-8zm0 16h16v8H48zm24 0h16v8H72zm-58 8h16v8H14zm34 16h8v16h-8zm16 8h16v8H64zm24-8h16v16H88zm-40 24h24v8H48zm32 0h16v16H80zm-32 16h16v8H48z" fill="#162A13" />
+          </svg>
+        </div>
+        <div class="qr-info">
+          <strong>Thông tin chuyển khoản cọc (30%)</strong>
+          <p>Ngân hàng: <strong>Vietcombank — CN Đà Lạt</strong></p>
+          <p>Số TK: <strong>1028 6688 9999</strong> · Chủ TK: <strong>BAO NGUYEN XANH</strong></p>
+          <p>Số tiền cọc: <strong id="modal-deposit-amount">285.000đ</strong></p>
+          <p>Nội dung: <code id="modal-transfer-note">BNX-2026-0001</code></p>
+          <button type="button" id="copy-transfer-btn" class="btn btn-soft btn-sm">Sao chép nội dung CK</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= ROOM GALLERY MODAL ================= -->
+  <div id="gallery-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="gallery-title" hidden>
+    <div class="modal-card modal-card-gallery">
+      <button type="button" id="close-gallery-modal" class="modal-close" aria-label="Đóng bộ sưu tập ảnh">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6 6 18" /><path d="m6 6 12 12" />
+        </svg>
+      </button>
+      <h3 id="gallery-title">Thư viện ảnh phòng</h3>
+      <div id="gallery-grid" class="gallery-grid"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
